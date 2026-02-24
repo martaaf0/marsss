@@ -1,0 +1,283 @@
+    .general
+	{
+		width:1100px;
+		background: #c8c8c8;
+		border-radius:30px;
+		padding:20px;
+		margin:0 auto;
+	}
+	
+	
+	header
+	{
+		width:95%;
+		margin:50px;
+		padding:20px 0;
+		border-radius:15px;
+		background:#333;
+		/*background: #c8c8c8;*/
+	}
+	
+	header img
+	{
+		width:100%;
+		text-align:center;
+		color:#fff;
+		border: 4px solid black;
+		padding: 10px 0;
+		margin: 0 auto;
+		background: #444;
+		border-radius: 10px;
+
+
+	}	
+	
+
+	
+	body
+	{   
+	    background:red;
+	}
+	
+	header h1
+	{
+		text-align:center;
+		border:4px solid black;
+		width:90%;
+		margin-top:10px;
+	}
+
+	ul
+	{
+	}
+
+	nav ul
+	{
+		list-style-type:none;
+	}
+
+	nav ul li
+	{
+		float:left;
+		margin-right:5px;
+		border-radius:10px;
+	}
+
+	nav ul li a
+	{
+		text-decoration:none;
+		background:blue;
+		color:White;
+		font-size:20px;
+		padding:10px;
+	}	
+	
+	main 
+	{
+		width:80%;
+		margin:20px auto;
+		font-family:Arial, sans-serif
+	}
+
+	aside
+	{
+		width:25%;
+		float:right;
+		background:#eaeaea;
+		padding:15px;
+	}
+
+	footer
+	{
+		clear:both;
+	}
+
+	section
+	{
+		width:50%
+	}
+	
+	
+.contenido
+{
+	display: center;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.imagen img
+{
+	width:400%; 
+    border-radius: 0px;
+    margin-right:30px;
+}
+
+.introduccion
+{
+	font-size: 17px;
+    color: #333;
+    line-height: 1.6;
+    margin-top: 20px;
+    margin-left:40px;
+    margin-right: 40px;
+}
+
+main
+{
+	width: 100%;
+    background-color: #EDE7E6;
+    border-radius: 10px;
+    padding: 10px 0;
+    margin: 20px 0;
+}
+
+.contenedor
+{
+	width: 1200px;
+    background: gray;
+    border-radius: 30px;
+    padding: 20px;
+    margin:0 auto;
+}
+
+header {
+    width: 100%;
+    background: #333;
+    padding: 20px 0;
+    margin: 50px 0;
+    border-radius: 15px;
+}
+
+header h1 {
+    text-align: center;
+    color: #fff;
+    border: 4px solid black;
+    padding: 10px 0;
+    margin: 0 auto;
+    width: 80%;
+    background: #444;
+    border-radius: 10px;
+}
+
+.contenido {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.intro-imagen {
+    display:down;
+    gap: 20px; /* Espacio entre la imagen y el texto */
+    align-items:flex-start;
+    width: 70%;
+
+}
+
+.imagen-pequena {
+    width: 800px; /* Imagen en pequeño */
+    border-radius: 10px;
+}
+
+article {
+    flex-grow: 1; /* Esto hace que el artículo ocupe el espacio restante */
+}
+
+aside {
+    width: 35%; /* El aside ocupa un 30% del espacio */
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+aside h2 {
+    font-size: 18px;
+    color: #333;
+}
+
+aside ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+aside ul li {
+    margin-bottom: 100px;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #fffaf0, #f0e6ff);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.header-principal {
+  background-color: #6c5ce7;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.header-principal nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-guia {
+  background: linear-gradient(to right, #ffeaa7, #fab1a0);
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.contenedor-guia {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+.guia {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 300px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.guia:hover {
+  transform: translateY(-5px);
+}
+
+.img-guia {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.guia a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #6c5ce7;
+  font-weight: bold;
+}
+
+.footer-principal {
+  background-color: #6c5ce7;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+
+	

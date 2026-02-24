@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rutas por España</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffecd2, #fcb69f); /* fondo degradado bonito */
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: rgba(255, 255, 255, 0.7);
+      border-bottom: 2px solid #fcb69f;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #d9554d;
+      font-size: 2.5rem;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .ruta {
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 300px;
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .ruta:hover {
+      transform: scale(1.05);
+    }
+
+    .ruta img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .ruta h2 {
+      margin-top: 0;
+      color: #d9554d;
+    }
+
+    .ruta p {
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.7);
+      margin-top: 40px;
+      border-top: 2px solid #fcb69f;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rutas por España</h1>
+  </header>
+
+  <main>
+    <div class="ruta">
+      <img src="../imagenes/madrid.jpg" alt="Madrid">
+      <h2>Madrid</h2>
+      <p>Descubre la capital española con sus museos, plazas y gastronomía única. Pasea por el Retiro y visita el Museo del Prado.</p>
+    </div>
+
+    <div class="ruta">
+      <img src="../imagenes/barcelona.jpg" alt="Barcelona">
+      <h2>Barcelona</h2>
+      <p>La ciudad de Gaudí, sus playas y su arquitectura modernista. Explora La Sagrada Familia y las Ramblas.</p>
+    </div>
+
+    <div class="ruta">
+      <img src="../imagenes/sevilla.jpg" alt="Andalucía">
+      <h2>Andalucía</h2>
+      <p>Historia, flamenco y playas. Granada, Sevilla y Málaga te esperan con su luz y su cultura vibrante.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Explora España. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
